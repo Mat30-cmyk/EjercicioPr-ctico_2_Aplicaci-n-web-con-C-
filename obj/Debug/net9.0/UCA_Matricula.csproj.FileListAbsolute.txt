@@ -1,0 +1,204 @@
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\bin\Debug\net9.0\appsettings.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\bin\Debug\net9.0\UCA_Matricula.staticwebassets.runtime.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\bin\Debug\net9.0\UCA_Matricula.staticwebassets.endpoints.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\bin\Debug\net9.0\UCA_Matricula.exe
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\bin\Debug\net9.0\UCA_Matricula.deps.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\bin\Debug\net9.0\UCA_Matricula.runtimeconfig.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\bin\Debug\net9.0\UCA_Matricula.dll
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\bin\Debug\net9.0\UCA_Matricula.pdb
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\UCA_Matricula.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\UCA_Matricula.AssemblyInfoInputs.cache
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\UCA_Matricula.AssemblyInfo.cs
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\UCA_Matricula.csproj.CoreCompileInputs.cache
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\UCA_Matricula.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\UCA_Matricula.RazorAssemblyInfo.cache
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\UCA_Matricula.RazorAssemblyInfo.cs
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\UCA_Matricula.sourcelink.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\scopedcss\bundle\UCA_Matricula.styles.css
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\scopedcss\projectbundle\UCA_Matricula.bundle.scp.css
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\kio2k81082-b9sayid5wm.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\7vfcha30uh-61n19gt1b8.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\hwrb0rn610-xtxxf3hu2r.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\zupfhe5k1h-bqjiyaj88i.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\spyrj9c62r-c2jlpeoesf.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\9lg9cmo3tz-erw9l3u2r3.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\6p0fbuk6i5-aexeepp0ev.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\w4i9d6kgjs-d7shbmvgxk.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\uskkr1iybu-ausgxo2sd3.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\4f949f7gz6-k8d9w2qqmf.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\rlgdmdsubh-cosvhxvwiu.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\qjekp6zjjq-ub07r2b239.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\wuemhh1wme-fvhpjtyr6v.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\2u8fd47n6c-b7pk76d08c.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\wddb17iboq-fsbi9cje9m.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\kss5nnn5i9-rzd6atqjts.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\ulfol2utt0-ee0r1s7dh0.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\pcl715pxqo-dxx9fxp4il.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\ph158u7lpj-jd9uben2k1.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\6jfm2fw4az-khv3u5hwcm.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\n1hqfdp8na-r4e9w2rdcm.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\d128n1h2n8-lcd1t2u6c8.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\ssd2qlz9ft-c2oey78nd0.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\8suom0uhz0-tdbxkamptv.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\2foj6wnqpb-j5mq2jizvt.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\4xjmp0abou-06098lyss8.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\rfa7fq3s5r-nvvlpmu67g.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\1ix4c3htl9-s35ty4nyc5.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\a7xob3y5fo-pj5nd1wqec.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\vwxk3srf37-46ein0sx1k.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\1bz7vde4m8-v0zj4ognzu.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\duw4d3lrzm-37tfw0ft22.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\hig4vqi2nc-hrwsygsryq.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\gzvfnortoe-pk9g2wxc8p.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\k1ij53flr4-ft3s53vfgj.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\h8la5vynxo-6cfz1n2cew.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\sq2s59q5b0-6pdc2jztkx.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\lb4w5ibjna-493y06b0oq.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\cou4ipd960-iovd86k7lj.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\lhvraprjf5-vr1egmr9el.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\79is7vzjvr-kbrnm935zg.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\rdm9ivk1oj-jj8uyg4cgr.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\97da70dtxb-y7v9cxd14o.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\8nv1xt5021-notf2xhcfb.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\9j8nf036jb-h1s4sie4z3.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\o6iplp1zhu-63fj8s7r0e.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\zz46dn96sy-0j3bgjxly4.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\6txh9au4bh-47otxtyo56.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\codilrhbf8-4v8eqarkd7.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\3rhsoorpa5-356vix0kms.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\3ybthqo9rm-83jwlth58m.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\fky0t15vd2-mrlpezrjn3.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\dy9dzc5jm5-lzl9nlhx6b.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\g7e1u2ooh6-ag7o75518u.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\17ij1d6p25-x0q3zqp4vz.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\k5c6a19rds-0i3buxo5is.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\0w8otify61-o1o13a6vjx.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\09yvoicrbh-ttgo8qnofa.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\67cy22gglr-2z0ns9nrw6.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\vhk3ls9fw0-muycvpuwrr.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\zv890p83as-87fc7y1x7t.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\crdsd45gmm-mlv21k5csn.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\se4hjfh3yl-4odigjwerx.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\compressed\c1c3hu05sb-4odigjwerx.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\UCA_Matricula.dll
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\refint\UCA_Matricula.dll
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\UCA_Matricula.pdb
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\UCA_Matricula.genruntimeconfig.cache
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\obj\Debug\net9.0\ref\UCA_Matricula.dll
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\bin\Debug\net9.0\Data\estudiantes.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\bin\Debug\net9.0\Data\usuarios.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\bin\Debug\net9.0\Data\matriculas.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\bin\Debug\net9.0\Data\Programas.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\UCA_Matricula\bin\Debug\net9.0\Data\Periodos.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\bin\Debug\net9.0\appsettings.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\bin\Debug\net9.0\Data\estudiantes.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\bin\Debug\net9.0\Data\matriculas.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\bin\Debug\net9.0\Data\Periodos.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\bin\Debug\net9.0\Data\Programas.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\bin\Debug\net9.0\Data\usuarios.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\bin\Debug\net9.0\UCA_Matricula.staticwebassets.endpoints.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\bin\Debug\net9.0\UCA_Matricula.staticwebassets.runtime.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\bin\Debug\net9.0\UCA_Matricula.exe
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\bin\Debug\net9.0\UCA_Matricula.deps.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\bin\Debug\net9.0\UCA_Matricula.runtimeconfig.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\bin\Debug\net9.0\UCA_Matricula.dll
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\bin\Debug\net9.0\UCA_Matricula.pdb
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\UCA_Matricula.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\UCA_Matricula.AssemblyInfoInputs.cache
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\UCA_Matricula.AssemblyInfo.cs
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\UCA_Matricula.csproj.CoreCompileInputs.cache
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\UCA_Matricula.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\UCA_Matricula.RazorAssemblyInfo.cache
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\UCA_Matricula.RazorAssemblyInfo.cs
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\UCA_Matricula.sourcelink.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\scopedcss\bundle\UCA_Matricula.styles.css
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\scopedcss\projectbundle\UCA_Matricula.bundle.scp.css
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\kio2k81082-b9sayid5wm.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\7vfcha30uh-61n19gt1b8.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\hwrb0rn610-xtxxf3hu2r.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\zupfhe5k1h-bqjiyaj88i.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\spyrj9c62r-c2jlpeoesf.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\9lg9cmo3tz-erw9l3u2r3.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\6p0fbuk6i5-aexeepp0ev.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\w4i9d6kgjs-d7shbmvgxk.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\uskkr1iybu-ausgxo2sd3.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\4f949f7gz6-k8d9w2qqmf.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\rlgdmdsubh-cosvhxvwiu.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\qjekp6zjjq-ub07r2b239.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\wuemhh1wme-fvhpjtyr6v.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\2u8fd47n6c-b7pk76d08c.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\wddb17iboq-fsbi9cje9m.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\kss5nnn5i9-rzd6atqjts.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\ulfol2utt0-ee0r1s7dh0.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\pcl715pxqo-dxx9fxp4il.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\ph158u7lpj-jd9uben2k1.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\6jfm2fw4az-khv3u5hwcm.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\n1hqfdp8na-r4e9w2rdcm.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\d128n1h2n8-lcd1t2u6c8.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\ssd2qlz9ft-c2oey78nd0.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\8suom0uhz0-tdbxkamptv.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\2foj6wnqpb-j5mq2jizvt.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\4xjmp0abou-06098lyss8.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\rfa7fq3s5r-nvvlpmu67g.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\1ix4c3htl9-s35ty4nyc5.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\a7xob3y5fo-pj5nd1wqec.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\vwxk3srf37-46ein0sx1k.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\1bz7vde4m8-v0zj4ognzu.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\duw4d3lrzm-37tfw0ft22.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\hig4vqi2nc-hrwsygsryq.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\gzvfnortoe-pk9g2wxc8p.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\k1ij53flr4-ft3s53vfgj.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\h8la5vynxo-6cfz1n2cew.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\sq2s59q5b0-6pdc2jztkx.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\lb4w5ibjna-493y06b0oq.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\cou4ipd960-iovd86k7lj.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\lhvraprjf5-vr1egmr9el.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\79is7vzjvr-kbrnm935zg.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\rdm9ivk1oj-jj8uyg4cgr.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\97da70dtxb-y7v9cxd14o.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\8nv1xt5021-notf2xhcfb.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\9j8nf036jb-h1s4sie4z3.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\o6iplp1zhu-63fj8s7r0e.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\zz46dn96sy-0j3bgjxly4.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\6txh9au4bh-47otxtyo56.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\codilrhbf8-4v8eqarkd7.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\3rhsoorpa5-356vix0kms.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\3ybthqo9rm-83jwlth58m.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\fky0t15vd2-mrlpezrjn3.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\dy9dzc5jm5-lzl9nlhx6b.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\g7e1u2ooh6-ag7o75518u.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\17ij1d6p25-x0q3zqp4vz.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\k5c6a19rds-0i3buxo5is.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\0w8otify61-o1o13a6vjx.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\09yvoicrbh-ttgo8qnofa.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\67cy22gglr-2z0ns9nrw6.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\vhk3ls9fw0-muycvpuwrr.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\zv890p83as-87fc7y1x7t.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\crdsd45gmm-mlv21k5csn.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\se4hjfh3yl-4odigjwerx.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\compressed\c1c3hu05sb-4odigjwerx.gz
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\UCA_Matricula.dll
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\refint\UCA_Matricula.dll
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\UCA_Matricula.pdb
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\UCA_Matricula.genruntimeconfig.cache
+C:\Users\AlcaldiaMedellin\Desktop\C#\Ejercicio_Práctico_2_Aplicación web con C#\obj\Debug\net9.0\ref\UCA_Matricula.dll
